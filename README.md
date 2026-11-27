@@ -50,3 +50,8 @@ Read the original repo to learn how to use REST: [https://github.com/vortigern11
 
 ### 2. Motion blur direction is random
 Make sure the depth information is correct. To troubleshoot check this out: [marty's depth troubleshoot](https://guides.martysmods.com/reshade/depth/)
+
+# Thanks
+Thanks LateNightGaming for spreading the goodness that is Bungie's motion blur!
+
+[![LateNightGaming's Video](https://img.youtube.com/vi/m76ZcMVylaI/0.jpg)](https://www.youtube.com/watch?v=m76ZcMVylaI)
